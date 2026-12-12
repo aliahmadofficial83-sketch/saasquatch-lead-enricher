@@ -1,0 +1,6 @@
+{
+  "name": "SaaSquatch Lead Enricher",
+  "description": "B2B lead generation, enrichment, automatic duplicate removal, business email validation, and 0-100 company size and revenue scoring.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
