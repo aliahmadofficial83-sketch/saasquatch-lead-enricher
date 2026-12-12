@@ -1,0 +1,19 @@
+Company,Domain,Industry,Contact Name,Role,Email,Email Status,Is Business Email,Employees,Annual Revenue (USD),Size Score,Revenue Score,Lead Score (0-100),Priority Tier,Location,Source
+Northwind Logistics,northwindlogistics.com,Supply Chain & Freight,Elena Rostova,VP of Operations,elena.rostova@northwindlogistics.com,Valid Business,Yes,1420,118000000,46,46,92,High,"Chicago, IL",Sample Dataset
+Apex Freight Partners,apexfreight.com,Logistics,Carlos Mendez,Operations Director,cmendez@apexfreight.com,Valid Business,Yes,1250,110000000,46,46,92,High,Dallas TX,sample-template.csv
+Kestrel BioSystems,kestrelbio.com,Biotech & Diagnostics,Dr. Priya Nair,Head of Procurement,pnair@kestrelbio.com,Valid Business,Yes,640,76500000,41,45,86,High,"Boston, MA",Sample Dataset
+Cobalt Security Labs,cobaltseclabs.com,Cybersecurity,Devon Patel,CISO,devon@cobaltseclabs.com,Valid Business,Yes,510,61000000,40,44,84,High,"San Jose, CA",Sample Dataset
+Meridian Cold Storage,meridiancold.com,Warehousing & Logistics,Arthur Kowalski,Director of IT,akowalski@meridiancold,Invalid Email,No,410,52000000,37,44,81,High,"Minneapolis, MN",Sample Dataset
+Acme Cloud Systems,acmecloud.io,Cloud Infrastructure,Maya Lin,VP of Sales,maya.lin@acmecloud.io,Valid Business,Yes,450,48500000,38,43,81,High,San Francisco CA,sample-template.csv
+Vanguard FinOps,vanguardfinops.io,Fintech Infrastructure,Marcus Vance,Chief Revenue Officer,mvance@vanguardfinops.io,Valid Business,Yes,380,44000000,37,42,79,High,"New York, NY",Sample Dataset
+Redwood Dental Group,redwooddental.org,Healthcare Services,Dr. Samuel Ortiz,Managing Partner,sortiz@redwooddental.org,Valid Business,Yes,245,29200000,34,39,73,Medium,"Denver, CO",Sample Dataset
+Foundry Health Tech,foundryhealth.org,Healthcare SaaS,Nina Patel,Chief Technology Officer,nina@foundryhealth.org,Valid Business,Yes,185,21000000,31,36,67,Medium,Boston MA,sample-template.csv
+Clearwater Grid,clearwatergrid.com,Clean Energy SaaS,David Chen,Director of Engineering,dchen@clearwatergrid.com,Valid Business,Yes,165,18400000,30,35,64,Medium,"Austin, TX",Sample Dataset
+SignalPath Telemetry,signalpathtech.com,Developer Tools,Noah Takahashi,VP of Product,noah@signalpathtech.com,Valid Business,Yes,128,14600000,27,33,60,Medium,"San Francisco, CA",Sample Dataset
+Harborline Retail Tech,harborlineretail.com,E-Commerce Enablement,Hannah Brooks,VP Marketing,hannah.brooks@harborlineretail.com,Valid Business,Yes,92,9800000,25,30,54,Medium,"Seattle, WA",Sample Dataset
+Copperleaf Construction,copperleafbuild.com,Commercial Construction,Jordan Ellis,Head of Finance,jellis@copperleafbuild.com,Valid Business,Yes,78,8500000,24,28,52,Medium,"Phoenix, AZ",Sample Dataset
+Loomis Field Robotics,loomisrobotics.ai,Industrial Automation,Tessa Lindqvist,Co-Founder & COO,tessa.loomis@gmail.com,Personal / Free,No,34,3400000,17,22,38,Low,"Pittsburgh, PA",Sample Dataset
+Sparrow Analytics,sparrowanalytics.co,Data Analytics,Liam O'Connor,Head of Growth,liam.sparrow@gmail.com,Personal / Free,No,22,1800000,14,18,32,Low,Chicago IL,sample-template.csv
+Alder & Pine Studio,alderpine.co,Architecture & Design,Claire Moreau,Principal,info@alderpine.co,Role Inbox,Yes,18,1900000,13,19,31,Low,"Portland, OR",Sample Dataset
+Brightstone Staffing,brightstonestaffing.com,HR & Recruiting,Rachel Kim,Operations Lead,rachel.kim@yahoo.com,Personal / Free,No,14,1150000,12,14,26,Low,"Atlanta, GA",Sample Dataset
+Solstice Advisory,solsticeadvisory.com,B2B Consulting,Support Desk,Office Manager,info@solsticeadvisory.com,Role Inbox,Yes,14,950000,12,13,25,Low,Seattle WA,sample-template.csv
